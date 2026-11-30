@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080D1A,100:0A3A52&text=Nimish%20Powar&fontSize=55&fontColor=E6F9FF&fontAlignY=38&desc=Backend%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descSize=18&descAlignY=58&descColor=00E5FF" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:03040A,45:080D1A,100:1A0A1F&text=Nimish%20Powar&fontSize=58&fontColor=F4F7FF&fontAlignY=52&animation=fadeIn" alt="Nimish Powar — black hole inspired banner" />
 
 <a href="https://nimishpowar.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" /></a>
 <a href="https://www.linkedin.com/in/nimish-powar-a3024a31b"><img src="https://img.shields.io/badge/LINKEDIN-080D1A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" /></a>
