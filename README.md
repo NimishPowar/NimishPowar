@@ -1,107 +1,316 @@
-<div align="center">
+# DSA-Handbook
 
-<img src="./assets/endurance-banner.svg" alt="Nimish Powar with an original Endurance-inspired ring-shaped spacecraft in deep space" width="100%" />
+# DSA Arrays Revision Sheet (Day 1)
 
-<a href="https://nimishpowar.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" /></a>
-<a href="https://www.linkedin.com/in/nimish-powar-a3024a31b"><img src="https://img.shields.io/badge/LINKEDIN-080D1A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" /></a>
-<a href="mailto:nimishpowar811@gmail.com"><img src="https://img.shields.io/badge/EMAIL-080D1A?style=for-the-badge&logo=gmail&logoColor=FF5C8A" /></a>
+## Question 1: Find the Largest Element in an Array
 
-</div>
+### Problem
 
-## 🛰️ About
+Given an array of integers, return the largest element.
 
-Curious builder and MCA student at **IMCC, Pune**. I enjoy turning difficult problems into practical systems through backend engineering, machine learning, and data-driven exploration.
+### Example
 
-> **Why?** is my starting point. **What if?** is how I build.
-
-```text
-STATUS  ●  OPEN TO INTERNSHIPS AND COLLABORATIONS
-FOCUS   ●  BACKEND   •   MACHINE LEARNING   •   DATA SCIENCE
-MISSION ●  BUILD MEANINGFUL PRODUCTS WITH REAL-WORLD IMPACT
+```python
+arr = [12, 45, 7, 89, 23, 56]
 ```
 
-## 🚀 Featured Missions
+Output:
 
-<table>
-<tr>
-<td width="50%" valign="top">
+```python
+89
+```
 
-### <a href="https://github.com/NimishPowar/Space-Observation-Platform">Space Observation Platform</a>
+### Solution
 
-A data-driven astronomy platform for discovering visible celestial objects and planning observation sessions.
+```python
+def max_ele(arr):
+    if len(arr) == 0:
+        return None
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Clean%20Architecture-111827?style=flat-square" />
+    max_value = arr[0]
 
-</td>
-<td width="50%" valign="top">
+    for i in range(len(arr)):
+        if arr[i] > max_value:
+            max_value = arr[i]
 
-### <a href="https://github.com/NimishPowar/Solar-system">SolarView</a>
+    return max_value
+```
 
-An interactive 3D solar system with orbital controls, time presets, live simulation, and a polished HUD.
+**Pattern:** Running Maximum
 
-<a href="https://nimishpowar.github.io/Solar-system/"><img src="https://img.shields.io/badge/Live_Demo-00A7C4?style=flat-square&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" />
-<img src="https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=white" />
+**Time Complexity:** O(n)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Space Complexity:** O(1)
 
-### <a href="https://github.com/NimishPowar/MoonPhase">MoonPhase</a>
+---
 
-A physically driven real-time Moon phase simulation built from correct Earth, Moon, and lighting relationships.
+# Question 2: Find the Second Largest Element
 
-<a href="https://nimishpowar.github.io/MoonPhase/"><img src="https://img.shields.io/badge/Live_Demo-00A7C4?style=flat-square&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" />
-<img src="https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=white" />
+### Problem
 
-</td>
-<td width="50%" valign="top">
+Return the second largest element in an array.
 
-### <a href="https://github.com/NimishPowar/Collegedropoutprediction">Dropout Prediction</a>
+### Example
 
-A Flask machine-learning application for identifying student dropout risk and exploring analytical insights.
+```python
+arr = [12, 45, 7, 89, 23, 56]
+```
 
-<img src="https://img.shields.io/badge/Flask-111111?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-FF5C8A?style=flat-square" />
+Output
 
-</td>
-</tr>
-</table>
+```python
+56
+```
 
-## 🛸 Docking Sequence
+### Solution
 
-<p align="center">
-  <img src="./assets/docking.gif" alt="Ranger matching rotation and docking with an Endurance-inspired ring station" width="100%" />
-</p>
+```python
+def second_largest(arr):
+    if len(arr) < 2:
+        return None
 
-## 🧰 Technology Stack
+    largest = float("-inf")
+    second = float("-inf")
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,django,flask,mysql,mongodb,git,github,vscode&theme=dark&perline=10" />
-</p>
+    for num in arr:
+        if num > largest:
+            second = largest
+            largest = num
+        elif largest > num > second:
+            second = num
 
-## 📡 GitHub Telemetry
+    return second
+```
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NimishPowar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=FF5C8A&text_color=C9D1D9" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=NimishPowar&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=FF5C8A&currStreakLabel=00E5FF" />
-</p>
+**Pattern:** Running Maximum
 
-## 🔭 Next Missions
+**Time Complexity:** O(n)
 
-- Backend or data internship opportunities
-- Space, climate, and scientific software collaborations
-- Useful ML systems that combine automation with human impact
+**Space Complexity:** O(1)
 
-<div align="center">
+---
 
-[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00E5FF)](https://nimishpowar.github.io/portfolio/)
+# Question 3: Reverse an Array
 
-**CONNECTION STABLE · SYSTEMS NOMINAL · 2026**
+### Problem
 
-</div>
+Reverse an array in-place.
+
+### Example
+
+```python
+[2,4,6,8,10]
+```
+
+Output
+
+```python
+[10,8,6,4,2]
+```
+
+### Solution
+
+```python
+def reverse(arr):
+    left = 0
+    right = len(arr)-1
+
+    while left < right:
+        arr[left], arr[right] = arr[right], arr[left]
+        left += 1
+        right -= 1
+
+    return arr
+```
+
+**Pattern:** Two Pointers
+
+**Time Complexity:** O(n)
+
+**Space Complexity:** O(1)
+
+---
+
+# Question 4: Move Zeroes to the End
+
+### Problem
+
+Move all zeroes to the end while maintaining the order of non-zero elements.
+
+### Example
+
+```python
+[0,1,0,3,12]
+```
+
+Output
+
+```python
+[1,3,12,0,0]
+```
+
+### Solution
+
+```python
+def move_zeroes(arr):
+    insert = 0
+
+    for i in range(len(arr)):
+        if arr[i] != 0:
+            arr[insert] = arr[i]
+            insert += 1
+
+    for i in range(insert, len(arr)):
+        arr[i] = 0
+
+    return arr
+```
+
+**Pattern:** Reader–Writer
+
+**Time Complexity:** O(n)
+
+**Space Complexity:** O(1)
+
+---
+
+# Question 5: Remove Duplicates from a Sorted Array
+
+### Problem
+
+Remove duplicates in-place from a sorted array and return the number of unique elements.
+
+### Example
+
+```python
+[1,1,2,2,3,4,4,5]
+```
+
+After execution:
+
+```python
+[1,2,3,4,5,_,_,_]
+```
+
+Return:
+
+```python
+5
+```
+
+### Solution
+
+```python
+def remove_duplicates(arr):
+    if len(arr) == 0:
+        return 0
+
+    insert = 1
+
+    for i in range(1, len(arr)):
+        if arr[i] != arr[i-1]:
+            arr[insert] = arr[i]
+            insert += 1
+
+    return insert
+```
+
+**Pattern:** Reader–Writer
+
+**Time Complexity:** O(n)
+
+**Space Complexity:** O(1)
+
+---
+
+# Question 6: Rotate Array by One Position (Right)
+
+### Problem
+
+Rotate an array to the right by one position.
+
+### Example
+
+```python
+[1,2,3,4,5]
+```
+
+Output
+
+```python
+[5,1,2,3,4]
+```
+
+### Solution
+
+```python
+def rotate(arr):
+    if len(arr) <= 1:
+        return arr
+
+    temp = arr[-1]
+
+    for i in range(len(arr)-1, 0, -1):
+        arr[i] = arr[i-1]
+
+    arr[0] = temp
+
+    return arr
+```
+
+**Pattern:** Shifting Elements
+
+**Time Complexity:** O(n)
+
+**Space Complexity:** O(1)
+
+---
+
+# Question 7: Best Time to Buy and Sell Stock
+
+### Problem
+
+Buy once and sell once to maximize profit.
+
+### Example
+
+```python
+[7,1,5,3,6,4]
+```
+
+Output
+
+```python
+5
+```
+
+### Solution
+
+```python
+def max_profit(prices):
+    if len(prices) == 0:
+        return 0
+
+    min_price = prices[0]
+    max_profit = 0
+
+    for i in range(1, len(prices)):
+        if prices[i] < min_price:
+            min_price = prices[i]
+        else:
+            profit = prices[i] - min_price
+            if profit > max_profit:
+                max_profit = profit
+
+    return max_profit
+```
+
+**Pattern:** Running Minimum
+
+**Time Complexity:** O(n)
+
+**Space Complexity:** O(1)
+
+---
+
+
