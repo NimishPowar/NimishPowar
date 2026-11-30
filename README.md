@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:03040A,45:080D1A,100:1A0A1F&text=Nimish%20Powar&fontSize=58&fontColor=F4F7FF&fontAlignY=52&animation=fadeIn" alt="Nimish Powar — black hole inspired banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:03040A,45:080D1A,100:1A0A1F&text=NIMISH%20POWAR&fontSize=58&fontColor=F4F7FF&fontAlignY=48&animation=twinkling&desc=🛰️%20BUILDING%20BEYOND%20BOUNDARIES&descSize=18&descAlignY=72&descColor=00E5FF" alt="Nimish Powar — Space-Themed Header" />
 
 <a href="https://nimishpowar.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" /></a>
 <a href="https://www.linkedin.com/in/nimish-powar-a3024a31b"><img src="https://img.shields.io/badge/LINKEDIN-080D1A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" /></a>
