@@ -73,6 +73,12 @@ A Flask machine-learning application for identifying student dropout risk and ex
 </tr>
 </table>
 
+## 🛸 Docking Sequence
+
+<p align="center">
+  <img src="./assets/docking.gif" alt="Ranger matching rotation and docking with an Endurance-inspired ring station" width="100%" />
+</p>
+
 ## 🧰 Technology Stack
 
 <p align="center">
