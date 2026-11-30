@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Nimish Powar — Endurance-inspired space banner</title>
+  <desc id="desc">A custom illustration of a ring-shaped spacecraft inspired by the rotating Endurance from Interstellar, against a deep-space nebula.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03040a"/>
+      <stop offset="0.55" stop-color="#10152b"/>
+      <stop offset="1" stop-color="#24102d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ship" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f7ff"/>
+      <stop offset=".5" stop-color="#91a8c9"/>
+      <stop offset="1" stop-color="#425577"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#space)"/>
+  <ellipse cx="880" cy="150" rx="280" ry="150" fill="url(#glow)" filter="url(#soft)"/>
+  <g fill="#d9f7ff">
+    <circle cx="58" cy="42" r="1.5"/><circle cx="147" cy="236" r="1.2"/><circle cx="226" cy="74" r="1"/>
+    <circle cx="330" cy="258" r="1.5"/><circle cx="415" cy="42" r="1"/><circle cx="513" cy="214" r="1.2"/>
+    <circle cx="608" cy="64" r="1.5"/><circle cx="700" cy="260" r="1"/><circle cx="1000" cy="43" r="1.2"/>
+    <circle cx="1142" cy="232" r="1.4"/><circle cx="1104" cy="87" r="1"/><circle cx="790" cy="31" r="1"/>
+  </g>
+  <g transform="translate(875 150) rotate(-18)" stroke-linejoin="round">
+    <!-- Original, simplified ring-station illustration inspired by a rotating spacecraft -->
+    <ellipse rx="167" ry="78" fill="none" stroke="#07101e" stroke-width="30" opacity=".8"/>
+    <ellipse rx="167" ry="78" fill="none" stroke="url(#ship)" stroke-width="20"/>
+    <ellipse rx="143" ry="62" fill="none" stroke="#00e5ff" stroke-width="2" opacity=".8"/>
+    <g stroke="#b9c9df" stroke-width="8" opacity=".95">
+      <path d="M0 0L0-69M0 0L0 69M0 0L-147-28M0 0L147 28M0 0L-132 43M0 0L132-43"/>
+    </g>
+    <path d="M-23-15L-70-27L-103-21L-65-5L-29-4Z" fill="#dce8f8" stroke="#60779b" stroke-width="3"/>
+    <path d="M23 15L70 27L103 21L65 5L29 4Z" fill="#a8bad4" stroke="#60779b" stroke-width="3"/>
+    <circle r="24" fill="#101b2c" stroke="#e9f4ff" stroke-width="5"/>
+    <circle r="9" fill="#00e5ff"/>
+    <path d="M-13 0H13M0-13V13" stroke="#eafaff" stroke-width="3"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="70" y="132" fill="#f4f7ff" font-size="54" font-weight="700" letter-spacing="2">NIMISH POWAR</text>
+    <text x="74" y="174" fill="#00e5ff" font-size="17" letter-spacing="4">BUILDING BEYOND BOUNDARIES</text>
+    <path d="M74 198H410" stroke="#00e5ff" stroke-width="2" opacity=".7"/>
+    <text x="74" y="230" fill="#a9b7d0" font-size="13" letter-spacing="2">MISSION LOG  •  DEEP SPACE</text>
+  </g>
+</svg>
